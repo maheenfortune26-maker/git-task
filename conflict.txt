@@ -1,1 +1,1 @@
-"master version" 
+"resolved version" 
